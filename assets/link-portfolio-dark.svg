@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="262" height="52" viewBox="0 0 262 52" role="img" aria-label="PORTFOLIO: aether-dz.vercel.app">
+  <defs>
+    <linearGradient id="g-portfolio" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b18"/>
+      <stop offset="100%" stop-color="#14151e"/>
+    </linearGradient>
+    <linearGradient id="rim-portfolio" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#dfb86c" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#dfb86c" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .pill-bg { fill: url(#g-portfolio); stroke: #dfb86c; stroke-opacity: 0.72; stroke-width: 1.1; }
+    .lbl { font-family: JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9px; font-weight: 600; letter-spacing: 1.5px; fill: #dfb86c; }
+    .val { font-family: Space Grotesk, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #f4efe6; }
+    .arr { font-family: ui-monospace, monospace; font-size: 12px; fill: #9b9fa9; }
+    @keyframes pulse { 0%, 100% { opacity: 0.9; } 50% { opacity: 0.35; } }
+    .dot { fill: #dfb86c; animation: pulse 2.6s ease-in-out infinite; }
+  </style>
+  <rect class="pill-bg" x="1" y="1" width="260" height="50" rx="11"/>
+  <rect x="14" y="1" width="144" height="1.5" rx="0.75" fill="url(#rim-portfolio)"/>
+  <rect x="10" y="10" width="32" height="32" rx="8" fill="rgba(223,184,108,0.12)"/>
+  <g transform="translate(16, 16) scale(0.84)"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 0c2.8 2.8 4.2 6.2 4.2 10s-1.4 7.2-4.2 10m0-20C9.2 4.8 7.8 8.2 7.8 12s1.4 7.2 4.2 10M2.6 9h18.8M2.6 15h18.8" fill="none" stroke="#dfb86c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text class="lbl" x="52" y="21">PORTFOLIO</text>
+  <text class="val" x="52" y="38">aether-dz.vercel.app</text>
+  <circle class="dot" cx="246" cy="17" r="2.2"/>
+  <text class="arr" x="242" y="38">↗</text>
+</svg>

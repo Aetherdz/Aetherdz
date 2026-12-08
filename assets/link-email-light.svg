@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="272" height="52" viewBox="0 0 272 52" role="img" aria-label="EMAIL: arthur_exe@proton.me">
+  <defs>
+    <linearGradient id="g-email" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f4f0e8"/>
+      <stop offset="100%" stop-color="#ece7dd"/>
+    </linearGradient>
+    <linearGradient id="rim-email" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#926218" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#926218" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .pill-bg { fill: url(#g-email); stroke: #d4cdc0; stroke-opacity: 1; stroke-width: 1.1; }
+    .lbl { font-family: JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9px; font-weight: 600; letter-spacing: 1.5px; fill: #926218; }
+    .val { font-family: Space Grotesk, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #1a1c24; }
+    .arr { font-family: ui-monospace, monospace; font-size: 12px; fill: #5e6270; }
+    @keyframes pulse { 0%, 100% { opacity: 0.9; } 50% { opacity: 0.35; } }
+    .dot { fill: #926218; animation: pulse 2.6s ease-in-out infinite; }
+  </style>
+  <rect class="pill-bg" x="1" y="1" width="270" height="50" rx="11"/>
+  <rect x="14" y="1" width="149" height="1.5" rx="0.75" fill="url(#rim-email)"/>
+  <rect x="10" y="10" width="32" height="32" rx="8" fill="rgba(146,98,24,0.10)"/>
+  <g transform="translate(16, 16) scale(0.84)"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="#926218" stroke-width="1.8"/><path d="m4 7 8 6 8-6" fill="none" stroke="#926218" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text class="lbl" x="52" y="21">EMAIL</text>
+  <text class="val" x="52" y="38">arthur_exe@proton.me</text>
+  <circle class="dot" cx="256" cy="17" r="2.2"/>
+  <text class="arr" x="252" y="38">↗</text>
+</svg>

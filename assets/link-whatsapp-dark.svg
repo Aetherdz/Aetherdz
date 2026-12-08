@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="242" height="52" viewBox="0 0 242 52" role="img" aria-label="WHATSAPP: +213 540 419 314">
+  <defs>
+    <linearGradient id="g-whatsapp" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#171923"/>
+      <stop offset="100%" stop-color="#12131a"/>
+    </linearGradient>
+    <linearGradient id="rim-whatsapp" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .pill-bg { fill: url(#g-whatsapp); stroke: #2d3040; stroke-opacity: 1; stroke-width: 1.1; }
+    .lbl { font-family: JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9px; font-weight: 600; letter-spacing: 1.5px; fill: #34d399; }
+    .val { font-family: Space Grotesk, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #f4efe6; }
+    .arr { font-family: ui-monospace, monospace; font-size: 12px; fill: #9b9fa9; }
+    @keyframes pulse { 0%, 100% { opacity: 0.9; } 50% { opacity: 0.35; } }
+    .dot { fill: #34d399; animation: pulse 2.6s ease-in-out infinite; }
+  </style>
+  <rect class="pill-bg" x="1" y="1" width="240" height="50" rx="11"/>
+  <rect x="14" y="1" width="133" height="1.5" rx="0.75" fill="url(#rim-whatsapp)"/>
+  <rect x="10" y="10" width="32" height="32" rx="8" fill="rgba(52,211,153,0.12)"/>
+  <g transform="translate(16, 16) scale(0.84)"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5Z" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 9.2c.2-.4.5-.4.8-.4h.6c.2 0 .4.1.5.4l.7 1.7c.1.3 0 .5-.1.7l-.5.6c.5 1 1.4 1.8 2.4 2.3l.6-.5c.2-.2.4-.2.7-.1l1.6.8c.3.1.4.3.4.5v.6c0 .4-.3.8-.8.9-1.1.2-2.7-.2-4.4-1.8-1.6-1.5-2.3-3.2-2.1-4.5.1-.5.3-.9.6-1.2Z" fill="#34d399"/></g>
+  <text class="lbl" x="52" y="21">WHATSAPP</text>
+  <text class="val" x="52" y="38">+213 540 419 314</text>
+  <circle class="dot" cx="226" cy="17" r="2.2"/>
+  <text class="arr" x="222" y="38">↗</text>
+</svg>

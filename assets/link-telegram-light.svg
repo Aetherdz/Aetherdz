@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="174" height="52" viewBox="0 0 174 52" role="img" aria-label="TELEGRAM: @PP9PS">
+  <defs>
+    <linearGradient id="g-telegram" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f4f0e8"/>
+      <stop offset="100%" stop-color="#ece7dd"/>
+    </linearGradient>
+    <linearGradient id="rim-telegram" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b2635" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#8b2635" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .pill-bg { fill: url(#g-telegram); stroke: #d4cdc0; stroke-opacity: 1; stroke-width: 1.1; }
+    .lbl { font-family: JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9px; font-weight: 600; letter-spacing: 1.5px; fill: #8b2635; }
+    .val { font-family: Space Grotesk, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #1a1c24; }
+    .arr { font-family: ui-monospace, monospace; font-size: 12px; fill: #5e6270; }
+    @keyframes pulse { 0%, 100% { opacity: 0.9; } 50% { opacity: 0.35; } }
+    .dot { fill: #8b2635; animation: pulse 2.6s ease-in-out infinite; }
+  </style>
+  <rect class="pill-bg" x="1" y="1" width="172" height="50" rx="11"/>
+  <rect x="14" y="1" width="95" height="1.5" rx="0.75" fill="url(#rim-telegram)"/>
+  <rect x="10" y="10" width="32" height="32" rx="8" fill="rgba(139,38,53,0.09)"/>
+  <g transform="translate(16, 16) scale(0.84)"><path d="M21 4 3 11.2l5.7 2.2 2.2 5.8 3.2-3.1 4.6 3.4L21 4Z" fill="none" stroke="#8b2635" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.7 13.4 17.8 7.6" fill="none" stroke="#8b2635" stroke-width="1.6" stroke-linecap="round"/></g>
+  <text class="lbl" x="52" y="21">TELEGRAM</text>
+  <text class="val" x="52" y="38">@PP9PS</text>
+  <circle class="dot" cx="158" cy="17" r="2.2"/>
+  <text class="arr" x="154" y="38">↗</text>
+</svg>
