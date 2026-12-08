@@ -1,38 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="232" viewBox="0 0 1200 232">
-  <rect width="1200" height="232" rx="14" fill="#12131a"/>
-  <text x="32" y="38" fill="#dfb86c" font-family="JetBrains Mono,ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" font-weight="600" letter-spacing="2">02 / SPECIALIZED STACK &amp; DISCIPLINES</text>
-  <g transform="translate(32, 58)">
-    <rect width="272" height="150" rx="12" fill="#181a24" stroke="#2c2e3a" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="196" viewBox="0 0 1200 196">
+  <rect width="1200" height="196" rx="14" fill="#12131a"/>
+  <g transform="translate(24, 22)">
+    <rect width="276" height="152" rx="12" fill="#171924" stroke="#2c2e3a" stroke-width="1"/>
+    <rect x="14" y="0" width="110" height="2.2" rx="1.1" fill="#dfb86c" fill-opacity="0.8"/>
     <text x="20" y="30" fill="#dfb86c" font-family="JetBrains Mono,ui-monospace,monospace" font-size="11" font-weight="600">01</text>
     <text x="20" y="56" fill="#f4efe6" font-family="Space Grotesk,-apple-system,Segoe UI,Helvetica,sans-serif" font-size="18" font-weight="700">Frontend &amp; Web</text>
-    <line x1="20" y1="70" x2="252" y2="70" stroke="#2c2e3a" stroke-width="1"/>
+    <line x1="20" y1="70" x2="256" y2="70" stroke="#2c2e3a" stroke-width="1"/>
     <text x="20" y="94" fill="#c8c2b8" font-family="JetBrains Mono,ui-monospace,monospace" font-size="11.5">TypeScript · JavaScript</text>
     <text x="20" y="115" fill="#c8c2b8" font-family="JetBrains Mono,ui-monospace,monospace" font-size="11.5">React 19 · Next.js · Astro</text>
     <text x="20" y="136" fill="#c8c2b8" font-family="JetBrains Mono,ui-monospace,monospace" font-size="11.5">Tailwind CSS · Vite · RTL</text>
   </g>
-  <g transform="translate(320, 58)">
-    <rect width="272" height="150" rx="12" fill="#181a24" stroke="#2c2e3a" stroke-width="1"/>
-    <text x="20" y="30" fill="#dfb86c" font-family="JetBrains Mono,ui-monospace,monospace" font-size="11" font-weight="600">02</text>
+  <g transform="translate(316, 22)">
+    <rect width="276" height="152" rx="12" fill="#171924" stroke="#2c2e3a" stroke-width="1"/>
+    <rect x="14" y="0" width="110" height="2.2" rx="1.1" fill="#60a5fa" fill-opacity="0.8"/>
+    <text x="20" y="30" fill="#60a5fa" font-family="JetBrains Mono,ui-monospace,monospace" font-size="11" font-weight="600">02</text>
     <text x="20" y="56" fill="#f4efe6" font-family="Space Grotesk,-apple-system,Segoe UI,Helvetica,sans-serif" font-size="18" font-weight="700">Desktop &amp; Mobile</text>
-    <line x1="20" y1="70" x2="252" y2="70" stroke="#2c2e3a" stroke-width="1"/>
+    <line x1="20" y1="70" x2="256" y2="70" stroke="#2c2e3a" stroke-width="1"/>
     <text x="20" y="94" fill="#c8c2b8" font-family="JetBrains Mono,ui-monospace,monospace" font-size="11.5">Rust · Tauri 2 · ratatui</text>
     <text x="20" y="115" fill="#c8c2b8" font-family="JetBrains Mono,ui-monospace,monospace" font-size="11.5">Kotlin · Dart · Android</text>
     <text x="20" y="136" fill="#c8c2b8" font-family="JetBrains Mono,ui-monospace,monospace" font-size="11.5">SQLite · Offline-First</text>
   </g>
-  <g transform="translate(608, 58)">
-    <rect width="272" height="150" rx="12" fill="#181a24" stroke="#2c2e3a" stroke-width="1"/>
-    <text x="20" y="30" fill="#dfb86c" font-family="JetBrains Mono,ui-monospace,monospace" font-size="11" font-weight="600">03</text>
+  <g transform="translate(608, 22)">
+    <rect width="276" height="152" rx="12" fill="#171924" stroke="#2c2e3a" stroke-width="1"/>
+    <rect x="14" y="0" width="110" height="2.2" rx="1.1" fill="#34d399" fill-opacity="0.8"/>
+    <text x="20" y="30" fill="#34d399" font-family="JetBrains Mono,ui-monospace,monospace" font-size="11" font-weight="600">03</text>
     <text x="20" y="56" fill="#f4efe6" font-family="Space Grotesk,-apple-system,Segoe UI,Helvetica,sans-serif" font-size="18" font-weight="700">Data &amp; AI Tooling</text>
-    <line x1="20" y1="70" x2="252" y2="70" stroke="#2c2e3a" stroke-width="1"/>
+    <line x1="20" y1="70" x2="256" y2="70" stroke="#2c2e3a" stroke-width="1"/>
     <text x="20" y="94" fill="#c8c2b8" font-family="JetBrains Mono,ui-monospace,monospace" font-size="11.5">PostgreSQL · Drizzle ORM</text>
     <text x="20" y="115" fill="#c8c2b8" font-family="JetBrains Mono,ui-monospace,monospace" font-size="11.5">Supabase · Better Auth</text>
     <text x="20" y="136" fill="#c8c2b8" font-family="JetBrains Mono,ui-monospace,monospace" font-size="11.5">Python · Node.js · MCP</text>
   </g>
-  <g transform="translate(896, 58)">
-    <rect width="272" height="150" rx="12" fill="#181a24" stroke="#2c2e3a" stroke-width="1"/>
-    <text x="20" y="30" fill="#dfb86c" font-family="JetBrains Mono,ui-monospace,monospace" font-size="11" font-weight="600">04</text>
+  <g transform="translate(900, 22)">
+    <rect width="276" height="152" rx="12" fill="#171924" stroke="#2c2e3a" stroke-width="1"/>
+    <rect x="14" y="0" width="110" height="2.2" rx="1.1" fill="#a78bfa" fill-opacity="0.8"/>
+    <text x="20" y="30" fill="#a78bfa" font-family="JetBrains Mono,ui-monospace,monospace" font-size="11" font-weight="600">04</text>
     <text x="20" y="56" fill="#f4efe6" font-family="Space Grotesk,-apple-system,Segoe UI,Helvetica,sans-serif" font-size="18" font-weight="700">Security &amp; Craft</text>
-    <line x1="20" y1="70" x2="252" y2="70" stroke="#2c2e3a" stroke-width="1"/>
+    <line x1="20" y1="70" x2="256" y2="70" stroke="#2c2e3a" stroke-width="1"/>
     <text x="20" y="94" fill="#c8c2b8" font-family="JetBrains Mono,ui-monospace,monospace" font-size="11.5">OWASP · Business Logic</text>
     <text x="20" y="115" fill="#c8c2b8" font-family="JetBrains Mono,ui-monospace,monospace" font-size="11.5">Trust Boundaries · Audits</text>
     <text x="20" y="136" fill="#c8c2b8" font-family="JetBrains Mono,ui-monospace,monospace" font-size="11.5">Local-First Architecture</text>

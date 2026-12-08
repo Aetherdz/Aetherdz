@@ -1,26 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="192" height="52" viewBox="0 0 192 52" role="img" aria-label="X / TWITTER: @Aether_Dz">
   <defs>
     <linearGradient id="g-x" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#f4f0e8"/>
-      <stop offset="100%" stop-color="#ece7dd"/>
+      <stop offset="0%" stop-color="#faf8f4"/>
+      <stop offset="100%" stop-color="#f0ece4"/>
     </linearGradient>
     <linearGradient id="rim-x" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#8b2635" stop-opacity="0.75"/>
-      <stop offset="100%" stop-color="#8b2635" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#334155" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#334155" stop-opacity="0"/>
     </linearGradient>
   </defs>
   <style>
     .pill-bg { fill: url(#g-x); stroke: #d4cdc0; stroke-opacity: 1; stroke-width: 1.1; }
-    .lbl { font-family: JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9px; font-weight: 600; letter-spacing: 1.5px; fill: #8b2635; }
-    .val { font-family: Space Grotesk, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #1a1c24; }
+    .lbl { font-family: JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 9px; font-weight: 600; letter-spacing: 1.5px; fill: #334155; }
+    .val { font-family: Space Grotesk, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, sans-serif; font-size: 13px; font-weight: 600; fill: #1a1c24; }
     .arr { font-family: ui-monospace, monospace; font-size: 12px; fill: #5e6270; }
     @keyframes pulse { 0%, 100% { opacity: 0.9; } 50% { opacity: 0.35; } }
-    .dot { fill: #8b2635; animation: pulse 2.6s ease-in-out infinite; }
+    .dot { fill: #334155; animation: pulse 2.6s ease-in-out infinite; }
   </style>
   <rect class="pill-bg" x="1" y="1" width="190" height="50" rx="11"/>
-  <rect x="14" y="1" width="105" height="1.5" rx="0.75" fill="url(#rim-x)"/>
-  <rect x="10" y="10" width="32" height="32" rx="8" fill="rgba(139,38,53,0.09)"/>
-  <g transform="translate(16, 16) scale(0.84)"><path d="M4.5 4h3.6l4.4 6 5.2-6H20l-6.4 7.3L20.5 20h-3.6l-4.8-6.6L6.3 20H4l6.8-7.8L4.5 4Z" fill="#8b2635"/></g>
+  <rect x="14" y="1" width="111" height="1.8" rx="0.9" fill="url(#rim-x)"/>
+  <rect x="10" y="10" width="32" height="32" rx="8" fill="#33415518"/>
+  <g transform="translate(16, 16) scale(0.84)"><path d="M4.5 4h3.6l4.4 6 5.2-6H20l-6.4 7.3L20.5 20h-3.6l-4.8-6.6L6.3 20H4l6.8-7.8L4.5 4Z" fill="#334155"/></g>
   <text class="lbl" x="52" y="21">X / TWITTER</text>
   <text class="val" x="52" y="38">@Aether_Dz</text>
   <circle class="dot" cx="176" cy="17" r="2.2"/>
